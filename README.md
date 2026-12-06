@@ -1,8 +1,8 @@
 # OIBSIP – Oasis Infobyte Internship
 
--**Name:** Animesh Upadhyay
--**Track:** Data Analytics
--**Duration:** 1 month (Dec 2026)
+- **Name:** Animesh Upadhyay
+- **Track:** Data Analytics
+- **Duration:** 1 month (Dec 2026)
 
 This repository contains all my task submissions for the Oasis Infobyte
 Data Analytics internship.
